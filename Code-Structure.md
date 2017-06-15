@@ -1,5 +1,3 @@
-# Code Structure
-
 ## Overview
 * Components
 * Models
